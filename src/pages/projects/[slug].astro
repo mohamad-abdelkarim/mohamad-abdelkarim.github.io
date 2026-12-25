@@ -215,6 +215,32 @@ const og = await getImage({ src: d.cover, width: 1200, format: 'jpg' });
     overflow: hidden;
     background: var(--tile);
   }
+  @media (max-width: 700px) {
+    .back {
+      margin-top: 16px;
+    }
+    .top {
+      gap: 28px;
+      padding: 12px 0 28px;
+    }
+    .intro {
+      font-size: 18px;
+    }
+    .hero a {
+      margin: 0 calc(-1 * var(--pad));
+    }
+    .hero figcaption {
+      padding-top: 8px;
+    }
+    .next {
+      margin-top: 64px;
+      padding-top: 28px;
+      gap: 20px;
+    }
+    .nimg {
+      flex: 1 1 100%;
+    }
+  }
   .lightbox {
     max-width: 96vw;
     max-height: 94vh;

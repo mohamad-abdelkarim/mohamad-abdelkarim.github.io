@@ -22,5 +22,7 @@ blocks:
     - Matching stage & backdrop
 - type: images
   layout: full
-  images: []
+  images:
+  - src: ./images/02-stage.jpg
+    caption: Stage
 ---

@@ -58,6 +58,20 @@ const social = site.social.filter((s) => s.url);
   .row a:hover {
     color: var(--paper);
   }
+  @media (max-width: 700px) {
+    footer {
+      margin-top: 64px;
+    }
+    .wrap {
+      padding-top: 56px;
+    }
+    .row {
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 40px;
+      font-size: 16px;
+    }
+  }
   .copy {
     margin: 32px 0 0;
     font-size: 13px;

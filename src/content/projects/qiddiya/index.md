@@ -22,5 +22,12 @@ blocks:
     - Lounge with city views
 - type: images
   layout: '2'
-  images: []
+  images:
+  - src: ./images/02-f1-car-feature-wall.jpg
+    caption: F1 car feature wall
+  - src: ./images/03-staircase.jpg
+    caption: Staircase
+  - src: ./images/04-lounge-with-city-views.jpg
+    caption: Lounge with city views
+  - src: ./images/05-image.jpg
 ---

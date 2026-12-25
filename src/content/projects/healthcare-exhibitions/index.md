@@ -43,11 +43,14 @@ blocks:
     caption: Rehabilitation corner
   - src: ./images/08-image.jpg
 - type: images
-  layout: '3'
+  layout: '2'
   images:
   - src: ./images/09-consultation-lounge.jpg
     caption: Consultation lounge
   - src: ./images/10-image.jpg
+- type: images
+  layout: full
+  images:
   - src: ./images/11-plan.jpg
     caption: Plan
 - type: text
@@ -77,17 +80,23 @@ blocks:
     caption: Information totems
   - src: ./images/18-image.jpg
 - type: images
-  layout: '3'
+  layout: '2'
   images:
   - src: ./images/19-meeting-room.jpg
     caption: Meeting room
   - src: ./images/20-aerial-view.jpg
     caption: Aerial view
+- type: images
+  layout: full
+  images:
   - src: ./images/21-plan.jpg
     caption: Plan
 - type: text
   heading: Getinge
+  body: An open booth built around two visitor journeys, The CSSD Journey and The OR Journey, told step by step on large graphic walls, with interactive screens, a central display cylinder and a lounge for meetings.
 - type: images
   layout: full
-  images: []
+  images:
+  - src: ./images/22-getinge.jpg
+    caption: Getinge
 ---

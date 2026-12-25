@@ -26,7 +26,11 @@ blocks:
     - Modular, fast-install structure
 - type: images
   layout: '2'
-  images: &id001 []
+  images:
+  - src: ./images/02-bar-option-b.jpg
+    caption: Bar — option B
+  - src: ./images/03-fandom-kiosk.jpg
+    caption: Fandom kiosk
 - type: text
   heading: One bar, many brands
   body: |
@@ -41,5 +45,13 @@ blocks:
     - Consistent look across the festival
 - type: images
   layout: '2'
-  images: *id001
+  images:
+  - src: ./images/04-britvic.jpg
+    caption: Britvic
+  - src: ./images/05-heineken-0-0.jpg
+    caption: Heineken 0.0
+  - src: ./images/06-soundstorm-25.jpg
+    caption: Soundstorm 25
+  - src: ./images/07-pepsi.jpg
+    caption: Pepsi
 ---

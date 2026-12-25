@@ -50,5 +50,12 @@ blocks:
     - Hidden cove lighting
 - type: images
   layout: '2'
-  images: []
+  images:
+  - src: ./images/05-main-axis.jpg
+    caption: Main axis
+  - src: ./images/06-entrance-door.jpg
+    caption: Entrance door
+  - src: ./images/07-image.jpg
+  - src: ./images/08-seating.jpg
+    caption: Seating
 ---

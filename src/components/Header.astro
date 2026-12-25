@@ -12,12 +12,14 @@ const links = [
   { key: 'about', label: 'About', href: url('about/') },
   { key: 'lab', label: 'Lab', href: url('lab/') },
 ];
+const arrow = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>';
 ---
 
-<header class="wrap">
+<header class="wrap" data-header>
   <div class="bar">
     <a href={url()} class="logo" aria-label="Mohamad Abdelkarim — home"><Logo height={36} /></a>
-    <nav aria-label="Main">
+
+    <nav aria-label="Main" class="desktop">
       {
         links.map((l) => (
           <a href={l.href} aria-current={active === l.key ? 'page' : undefined}>
@@ -26,22 +28,55 @@ const links = [
           </a>
         ))
       }
-      <a href={url(site.cv)} class="pill resume" target="_blank" rel="noopener">
-        Resume
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
-      </a>
-      <a href="#contact" class="pill contact">
-        Contact
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg>
-      </a>
+      <a href={url(site.cv)} class="pill resume" target="_blank" rel="noopener">Resume <Fragment set:html={arrow} /></a>
+      <a href="#contact" class="pill contact">Contact <Fragment set:html={arrow} /></a>
     </nav>
+
+    <div class="mobile">
+      <a href={url(site.cv)} class="pill resume" target="_blank" rel="noopener">Resume</a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-btn>
+        <span></span><span></span>
+      </button>
+    </div>
   </div>
+
+  <nav id="mobile-menu" class="panel" aria-label="Main" hidden data-menu>
+    {
+      links.map((l) => (
+        <a href={l.href} aria-current={active === l.key ? 'page' : undefined}>
+          {l.label}
+          {active === l.key && <span class="on" aria-hidden="true" />}
+        </a>
+      ))
+    }
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
+
+<script>
+  const header = document.querySelector<HTMLElement>('[data-header]');
+  const btn = header?.querySelector<HTMLButtonElement>('[data-menu-btn]');
+  const menu = header?.querySelector<HTMLElement>('[data-menu]');
+  const setOpen = (open: boolean) => {
+    if (!btn || !menu) return;
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    menu.hidden = !open;
+    header?.classList.toggle('open', open);
+  };
+  btn?.addEventListener('click', () => setOpen(btn.getAttribute('aria-expanded') !== 'true'));
+  menu?.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && header?.classList.contains('open')) {
+      setOpen(false);
+      btn?.focus();
+    }
+  });
+</script>
 
 <style>
   .bar {
     display: flex;
-    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
     gap: 16px;
@@ -52,7 +87,7 @@ const links = [
     padding: 6px 0;
     color: var(--ink);
   }
-  nav {
+  .desktop {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -61,7 +96,7 @@ const links = [
     font-weight: 600;
     font-size: 18px;
   }
-  nav a {
+  .desktop a {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -72,15 +107,22 @@ const links = [
     height: 9px;
     border-radius: 50%;
     background: var(--accent);
+    flex: none;
   }
   .pill {
+    display: flex;
+    align-items: center;
     gap: 8px;
     padding: 13px 24px;
     border-radius: 999px;
+    font-family: var(--display);
+    font-weight: 600;
     transition: background 0.2s ease, color 0.2s ease;
   }
-  .resume {
+  .desktop .resume {
     margin-left: 10px;
+  }
+  .resume {
     background: var(--accent);
     color: var(--ink);
   }
@@ -96,23 +138,72 @@ const links = [
     color: var(--paper);
     background: var(--accent-text);
   }
-  @media (max-width: 560px) {
-    nav {
-      font-size: 15px;
-      gap: 4px;
-    }
-    nav a {
-      padding: 10px 6px;
-      gap: 6px;
-    }
-    .pill {
-      padding: 10px 13px;
-    }
-    .pill svg {
+
+  .mobile,
+  .panel {
+    display: none;
+  }
+
+  @media (max-width: 860px) {
+    .desktop {
       display: none;
     }
-    .resume {
-      margin-left: 0;
+    .bar {
+      padding: 14px 0;
+    }
+    .mobile {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .mobile .pill {
+      padding: 11px 18px;
+      font-size: 16px;
+    }
+    .menu-btn {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 0;
+      background: var(--ink);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    .menu-btn span {
+      width: 18px;
+      height: 2px;
+      background: var(--paper);
+      transition: transform 0.25s ease;
+    }
+    .open .menu-btn span:first-child {
+      transform: translateY(4px) rotate(45deg);
+    }
+    .open .menu-btn span:last-child {
+      transform: translateY(-4px) rotate(-45deg);
+    }
+    .panel:not([hidden]) {
+      display: flex;
+      flex-direction: column;
+      padding: 8px 0 16px;
+      border-bottom: 1px solid var(--line);
+    }
+    .panel a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      font-family: var(--display);
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      border-bottom: 1px solid var(--line-soft);
+    }
+    .panel a:last-child {
+      border-bottom: 0;
     }
   }
 </style>

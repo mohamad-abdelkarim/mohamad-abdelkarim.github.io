@@ -23,5 +23,13 @@ blocks:
     - UE5 rigged
 - type: images
   layout: '4'
-  images: []
+  images:
+  - src: ./images/02-portrait.jpg
+    caption: Portrait
+  - src: ./images/03-back-view.jpg
+    caption: Back view
+  - src: ./images/04-wireframe.jpg
+    caption: Wireframe
+  - src: ./images/05-wireframe.jpg
+    caption: Wireframe
 ---

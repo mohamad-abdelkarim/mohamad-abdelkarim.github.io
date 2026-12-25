@@ -15,7 +15,11 @@ blocks:
   body: A bold orange booth with flowing curves, an oversized hummus graphic, a video wall framed by a glowing ring and a product fridge.
 - type: images
   layout: '2'
-  images: &id001 []
+  images:
+  - src: ./images/02-image.jpg
+  - src: ./images/03-image.jpg
+  - src: ./images/04-image.jpg
+  - src: ./images/05-image.jpg
 - type: text
   heading: Peugeot
   body: A car display for the Peugeot 408, set on a floor of curving track lines with a shield-shaped logo wall, LED screen and lounge seating.
@@ -47,5 +51,7 @@ blocks:
     - Compact, efficient layouts
 - type: images
   layout: full
-  images: *id001
+  images:
+  - src: ./images/12-profit-sports-solutions.jpg
+    caption: Profit Sports Solutions
 ---

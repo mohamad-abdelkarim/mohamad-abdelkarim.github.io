@@ -17,7 +17,8 @@ blocks:
   body: A sculptural pavilion where a dark ribbon folds over the booth to form open arches, traced by flowing cyan light lines.
 - type: images
   layout: full
-  images: []
+  images:
+  - src: ./images/02-image.jpg
 - type: text
   heading: Modon
   body: An open booth framed by a floating branded bulkhead, with LED walls, interactive screens, a meeting area and a sculptural corner totem.

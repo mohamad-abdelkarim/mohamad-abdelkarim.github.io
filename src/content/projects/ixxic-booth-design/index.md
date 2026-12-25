@@ -22,5 +22,9 @@ blocks:
     - Illuminated signage & screens
 - type: images
   layout: '2'
-  images: []
+  images:
+  - src: ./images/02-side-view.jpg
+    caption: Side view
+  - src: ./images/03-top-view.jpg
+    caption: Top view
 ---

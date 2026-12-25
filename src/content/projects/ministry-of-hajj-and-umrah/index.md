@@ -38,7 +38,7 @@ blocks:
   - src: ./images/05-side-view.jpg
     caption: Side view
 - type: images
-  layout: '3'
+  layout: '2'
   images:
   - src: ./images/06-front-elevation.jpg
     caption: Front elevation
@@ -46,11 +46,11 @@ blocks:
     caption: Upper balcony
   - src: ./images/08-lounge.jpg
     caption: Lounge
-- type: images
-  layout: '2'
-  images:
   - src: ./images/09-meeting-room.jpg
     caption: Meeting room
+- type: images
+  layout: full
+  images:
   - src: ./images/10-plan.jpg
     caption: Plan
 - type: text

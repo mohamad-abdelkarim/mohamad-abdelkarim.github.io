@@ -16,7 +16,11 @@ blocks:
   heading: Almutkamila (MIC)
 - type: images
   layout: '2'
-  images: &id001 []
+  images:
+  - src: ./images/02-built-on-site.jpg
+    caption: Built on site
+  - src: ./images/03-concept-render.jpg
+    caption: Concept render
 - type: text
   heading: Archilife × Natural Life
   body: A shared booth for two landscape brands, built from warm wood slats, soft lighting and a living green wall, with a meeting table at the center joining both brands.
@@ -28,5 +32,7 @@ blocks:
     - Two brands, one booth
 - type: images
   layout: full
-  images: *id001
+  images:
+  - src: ./images/04-archilife-natural-life.jpg
+    caption: Archilife × Natural Life
 ---

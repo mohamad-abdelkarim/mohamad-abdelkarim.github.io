@@ -19,6 +19,20 @@ blocks:
     - Integrated ambient lighting
     - Warm neutral palette
 - type: images
+  layout: full
+  images:
+  - src: ./images/02-dressing-room.jpg
+    caption: Dressing room
+- type: images
   layout: '2'
-  images: []
+  images:
+  - src: ./images/03-wardrobe.jpg
+    caption: Wardrobe
+  - src: ./images/04-bathroom.jpg
+    caption: Bathroom
+- type: images
+  layout: full
+  images:
+  - src: ./images/05-plan.jpg
+    caption: Plan
 ---

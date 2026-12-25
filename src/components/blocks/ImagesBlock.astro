@@ -12,10 +12,10 @@ const cols = layout === 'full' ? 1 : Math.min(Math.max(Number(layout) || 2, 1), 
 // Rows share one shape: tall pictures stay tall, wide ones stay wide.
 const portrait = images.filter((i) => i.src.height > i.src.width * 1.1).length > images.length / 2;
 const ratio = cols === 1 ? undefined : portrait ? '4 / 5' : '4 / 3';
-const sizes = cols === 1 ? '(max-width: 1440px) 100vw, 1312px' : `(max-width: 700px) 100vw, ${Math.round(100 / cols)}vw`;
+const sizes = cols === 1 ? '(max-width: 1440px) 100vw, 1312px' : `(max-width: 700px) 85vw, ${Math.round(100 / cols)}vw`;
 ---
 
-<div class="grid" style={`--cols:${cols}`} data-gallery>
+<div class:list={['grid', { multi: images.length > 1 }]} style={`--cols:${cols}`} data-gallery>
   {
     images.map((img) => (
       <figure>
@@ -60,14 +60,36 @@ const sizes = cols === 1 ? '(max-width: 1440px) 100vw, 1312px' : `(max-width: 70
   figcaption {
     padding-top: 10px;
   }
-  @media (max-width: 900px) {
+  @media (max-width: 900px) and (min-width: 701px) {
     .grid {
       grid-template-columns: repeat(min(var(--cols), 2), minmax(0, 1fr));
     }
   }
-  @media (max-width: 560px) {
+  @media (max-width: 700px) {
     .grid {
-      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .grid.multi {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      margin-left: calc(-1 * var(--pad));
+      margin-right: calc(-1 * var(--pad));
+      padding: 0 var(--pad);
+      scroll-padding: 0 var(--pad);
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+    .grid.multi::-webkit-scrollbar {
+      display: none;
+    }
+    .grid.multi figure {
+      flex: 0 0 84%;
+      scroll-snap-align: start;
+    }
+    .frame:hover :global(img) {
+      transform: none;
     }
   }
 </style>

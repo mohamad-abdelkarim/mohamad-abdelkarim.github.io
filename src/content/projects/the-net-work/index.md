@@ -21,10 +21,13 @@ blocks:
     - Flexible coworking spaces
     - Sustainable, energy-efficient design
 - type: images
-  layout: '3'
+  layout: full
   images:
   - src: ./images/02-aerial-view.jpg
     caption: Aerial view
+- type: images
+  layout: '2'
+  images:
   - src: ./images/03-entrance.jpg
     caption: Entrance
   - src: ./images/04-image.jpg
