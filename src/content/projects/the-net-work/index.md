@@ -23,18 +23,21 @@ blocks:
 - type: images
   layout: '3'
   images:
-  - src: ./images/02-image.jpg
-  - src: ./images/03-image.jpg
-  - src: ./images/04-floor-plan.jpg
-    caption: Floor plan
+  - src: ./images/02-aerial-view.jpg
+    caption: Aerial view
+  - src: ./images/03-entrance.jpg
+    caption: Entrance
+  - src: ./images/04-image.jpg
 - type: images
-  layout: '3'
+  layout: '4'
   images:
   - src: ./images/05-floor-plan.jpg
     caption: Floor plan
   - src: ./images/06-floor-plan.jpg
     caption: Floor plan
   - src: ./images/07-floor-plan.jpg
+    caption: Floor plan
+  - src: ./images/08-floor-plan.jpg
     caption: Floor plan
 - type: text
   heading: User experience
@@ -49,9 +52,8 @@ blocks:
     - Green roofs & facades
     - Energy efficiency
 - type: images
-  layout: '3'
+  layout: '2'
   images:
-  - src: ./images/08-image.jpg
   - src: ./images/09-image.jpg
   - src: ./images/10-image.jpg
 - type: images

@@ -3,7 +3,8 @@ title: Residential Interiors
 category: interior
 summary: Bedroom, dressing & bath
 order: 3
-cover: ./images/01-image.jpg
+cover: ./images/01-bedroom.jpg
+coverCaption: Bedroom
 intro: A modern aesthetic defined by clean lines and a neutral palette. Each space balances minimalist forms with warm, textured layers.
 meta:
 - label: Type
@@ -18,12 +19,6 @@ blocks:
     - Integrated ambient lighting
     - Warm neutral palette
 - type: images
-  layout: full
-  images:
-  - src: ./images/02-image.jpg
-- type: images
   layout: '2'
-  images:
-  - src: ./images/03-image.jpg
-  - src: ./images/04-image.jpg
+  images: []
 ---

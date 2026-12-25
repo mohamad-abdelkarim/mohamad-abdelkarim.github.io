@@ -28,4 +28,17 @@ blocks:
   images:
   - src: ./images/02-sayad.jpg
     caption: Sayad
+- type: images
+  layout: '3'
+  images:
+  - src: ./images/03-image.jpg
+  - src: ./images/04-image.jpg
+  - src: ./images/05-image.jpg
+- type: images
+  layout: '3'
+  images:
+  - src: ./images/06-image.jpg
+  - src: ./images/07-image.jpg
+  - src: ./images/08-top-view.jpg
+    caption: Top view
 ---

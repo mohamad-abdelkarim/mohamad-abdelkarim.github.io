@@ -3,7 +3,8 @@ title: Qiddiya
 category: interior
 summary: Motorsport-themed interior
 order: 2
-cover: ./images/01-image.jpg
+cover: ./images/01-reception.jpg
+coverCaption: Reception
 intro: A motorsport-inspired interior where the space itself becomes the display. A full F1 car is mounted on the wall as a sculptural centerpiece, framed by metal mesh, illuminated signage and an industrial palette.
 meta:
 - label: Location
@@ -20,9 +21,6 @@ blocks:
     - Mesh & metal industrial finishes
     - Lounge with city views
 - type: images
-  layout: '3'
-  images:
-  - src: ./images/02-image.jpg
-  - src: ./images/03-image.jpg
-  - src: ./images/04-image.jpg
+  layout: '2'
+  images: []
 ---

@@ -21,11 +21,5 @@ blocks:
     - Integrated glowing light
 - type: images
   layout: '2'
-  images:
-  - src: ./images/02-image.jpg
-  - src: ./images/03-entrance.jpg
-    caption: Entrance
-  - src: ./images/04-interior-tunnel.jpg
-    caption: Interior tunnel
-  - src: ./images/05-image.jpg
+  images: []
 ---

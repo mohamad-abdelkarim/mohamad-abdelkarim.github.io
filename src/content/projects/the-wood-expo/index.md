@@ -21,10 +21,15 @@ blocks:
     - Vertical multi-brand tower
     - From render to built booth
 - type: images
-  layout: '2'
+  layout: full
   images:
   - src: ./images/02-front-elevation.jpg
     caption: Front elevation
-  - src: ./images/03-built-on-site.jpg
+- type: images
+  layout: '2'
+  images:
+  - src: ./images/03-inside-the-booth.jpg
+    caption: Inside the booth
+  - src: ./images/04-built-on-site.jpg
     caption: Built on site
 ---

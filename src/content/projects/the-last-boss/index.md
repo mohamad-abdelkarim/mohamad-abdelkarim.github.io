@@ -22,10 +22,6 @@ blocks:
     - Substance Painter textures
     - UE5 rigged
 - type: images
-  layout: '2'
-  images:
-  - src: ./images/02-wireframe.jpg
-    caption: Wireframe
-  - src: ./images/03-topology.jpg
-    caption: Topology
+  layout: '4'
+  images: []
 ---

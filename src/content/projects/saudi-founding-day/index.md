@@ -26,6 +26,26 @@ blocks:
 - type: images
   layout: full
   images:
-  - src: ./images/02-the-coffee-booth.jpg
+  - src: ./images/02-image.jpg
+- type: images
+  layout: '3'
+  images:
+  - src: ./images/03-image.jpg
+  - src: ./images/04-image.jpg
+  - src: ./images/05-image.jpg
+- type: images
+  layout: '3'
+  images:
+  - src: ./images/06-image.jpg
+  - src: ./images/07-the-coffee-booth.jpg
     caption: The Coffee Booth
+  - src: ./images/08-the-coffee-booth.jpg
+    caption: The Coffee Booth
+- type: images
+  layout: '2'
+  images:
+  - src: ./images/09-image.jpg
+  - src: ./images/10-image.jpg
+  - src: ./images/11-image.jpg
+  - src: ./images/12-image.jpg
 ---

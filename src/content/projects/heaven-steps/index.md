@@ -22,8 +22,5 @@ blocks:
     - Landscaped courtyards
 - type: images
   layout: '2'
-  images:
-  - src: ./images/02-image.jpg
-  - src: ./images/03-courtyard.jpg
-    caption: Courtyard
+  images: []
 ---

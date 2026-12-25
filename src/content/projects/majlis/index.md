@@ -25,10 +25,13 @@ blocks:
     - Perforated linen lanterns
     - Travertine, walnut & brass
 - type: images
-  layout: '3'
+  layout: full
   images:
   - src: ./images/02-lounge-view.jpg
     caption: Lounge view
+- type: images
+  layout: '2'
+  images:
   - src: ./images/03-calligraphy-wall.jpg
     caption: Calligraphy wall
   - src: ./images/04-top-view.jpg
@@ -47,13 +50,5 @@ blocks:
     - Hidden cove lighting
 - type: images
   layout: '2'
-  images:
-  - src: ./images/05-main-axis.jpg
-    caption: Main axis
-  - src: ./images/06-entrance-door.jpg
-    caption: Entrance door
-  - src: ./images/07-motif-wall.jpg
-    caption: Motif wall
-  - src: ./images/08-seating.jpg
-    caption: Seating
+  images: []
 ---

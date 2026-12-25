@@ -21,10 +21,22 @@ blocks:
     - EWC merchandise counter
     - Keiser exhibition booth
 - type: images
+  layout: full
+  images:
+  - src: ./images/02-keiser.jpg
+    caption: Keiser
+- type: images
+  layout: '3'
+  images:
+  - src: ./images/03-keiser-feature-wall.jpg
+    caption: Keiser — feature wall
+  - src: ./images/04-ewc-red-bull-bar.jpg
+    caption: EWC — Red Bull bar
+  - src: ./images/05-ewc-merchandise-counter.jpg
+    caption: EWC — merchandise counter
+- type: images
   layout: '2'
   images:
-  - src: ./images/02-ewc-red-bull-bar.jpg
-    caption: EWC — Red Bull bar
-  - src: ./images/03-ewc-merchandise-counter.jpg
-    caption: EWC — merchandise counter
+  - src: ./images/06-image.jpg
+  - src: ./images/07-image.jpg
 ---

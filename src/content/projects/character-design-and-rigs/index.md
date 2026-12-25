@@ -3,8 +3,8 @@ title: Character Design & Rigs
 category: art
 summary: Blender · Substance Painter · UE5
 order: 34
-cover: ./images/01-the-last-boss.jpg
-coverCaption: The Last Boss
+cover: ./images/01-the-wood-witch.jpg
+coverCaption: The Wood Witch
 intro: A range of characters from chibi-stylized to realistic, all rigged for Unreal Engine 5.
 meta:
 - label: Software
@@ -17,12 +17,12 @@ blocks:
 - type: images
   layout: '3'
   images:
-  - src: ./images/02-the-wood-witch.jpg
-    caption: The Wood Witch
-  - src: ./images/03-the-barbarian.jpg
+  - src: ./images/02-the-barbarian.jpg
     caption: The Barbarian
-  - src: ./images/04-the-prude-devil.jpg
+  - src: ./images/03-the-prude-devil.jpg
     caption: The Prude Devil
+  - src: ./images/04-the-last-boss.jpg
+    caption: The Last Boss
 - type: images
   layout: '2'
   images:

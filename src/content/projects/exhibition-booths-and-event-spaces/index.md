@@ -18,11 +18,16 @@ blocks:
     - Signature brand moments
     - Designed for fabrication
 - type: images
-  layout: '2'
+  layout: full
   images:
   - src: ./images/02-image.jpg
+- type: images
+  layout: '2'
+  images:
   - src: ./images/03-conference-hall.jpg
     caption: Conference hall
   - src: ./images/04-image.jpg
   - src: ./images/05-image.jpg
+  - src: ./images/06-alula.jpg
+    caption: AlUla
 ---

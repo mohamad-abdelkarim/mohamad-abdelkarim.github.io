@@ -22,9 +22,5 @@ blocks:
     - Concepts for festivals & expos
 - type: images
   layout: '2'
-  images:
-  - src: ./images/02-concept-neon-street.jpg
-    caption: Concept — neon street
-  - src: ./images/03-concept-exhibition.jpg
-    caption: Concept — exhibition
+  images: []
 ---

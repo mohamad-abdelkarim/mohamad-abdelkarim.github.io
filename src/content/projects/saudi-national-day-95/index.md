@@ -3,8 +3,8 @@ title: Saudi National Day 95
 category: exhibitions
 summary: Themed event space
 order: 11
-cover: ./images/01-landmarks-skyline.jpg
-coverCaption: Landmarks skyline
+cover: ./images/01-main-backdrop.jpg
+coverCaption: Main backdrop
 intro: A themed space for Saudi National Day 95, built around the official theme “Our pride is in our nature” and a warm palette of terracotta walls, palms, woven baskets and traditional Sadu rugs.
 meta:
 - label: Event
@@ -23,13 +23,41 @@ blocks:
 - type: images
   layout: full
   images:
-  - src: ./images/02-book-of-the-kings.jpg
+  - src: ./images/02-landmarks-skyline.jpg
+    caption: Landmarks skyline
+- type: images
+  layout: '3'
+  images:
+  - src: ./images/03-book-of-the-kings.jpg
     caption: Book of the Kings
+  - src: ./images/04-coffee-counters.jpg
+    caption: Coffee counters
+  - src: ./images/05-light-boxes.jpg
+    caption: Light boxes
+- type: images
+  layout: '3'
+  images:
+  - src: ./images/06-entrance-gate.jpg
+    caption: Entrance gate
+  - src: ./images/07-image.jpg
+  - src: ./images/08-image.jpg
+- type: images
+  layout: '3'
+  images:
+  - src: ./images/09-image.jpg
+  - src: ./images/10-image.jpg
+  - src: ./images/11-image.jpg
+- type: images
+  layout: '3'
+  images:
+  - src: ./images/12-image.jpg
+  - src: ./images/13-image.jpg
+  - src: ./images/14-outdoor-screening.jpg
+    caption: Outdoor screening
 - type: images
   layout: '2'
   images:
-  - src: ./images/03-coffee-counters.jpg
-    caption: Coffee counters
-  - src: ./images/04-light-boxes.jpg
-    caption: Light boxes
+  - src: ./images/15-folk-games.jpg
+    caption: Folk games
+  - src: ./images/16-image.jpg
 ---
