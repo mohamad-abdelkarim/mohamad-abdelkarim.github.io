@@ -2,7 +2,7 @@
 title: Red Bull Bar Design
 category: exhibitions
 summary: Brand activation bar
-order: 15
+order: 0.1
 cover: ./images/01-on-site.jpg
 coverCaption: On site
 intro: 'A brand activation bar built around Red Bull’s identity: illuminated signage, the signature logo, integrated fridges and digital screens, all packed into a compact, high-impact counter.'

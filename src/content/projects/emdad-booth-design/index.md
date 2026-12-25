@@ -1,5 +1,5 @@
 ---
-title: ixxic Booth Design
+title: Emdad Booth Design
 category: exhibitions
 summary: Spiral exhibition booth
 order: 14
@@ -10,7 +10,7 @@ meta:
 - label: Type
   value: Exhibition booth
 - label: Brand
-  value: ixxic
+  value: Emdad
 blocks:
 - type: text
   body: Cool blue tones, illuminated signage, digital screens, curved seating and soft ambient lighting invite visitors to stay, talk and interact.

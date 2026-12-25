@@ -3,7 +3,6 @@ title: Middle East Propulsion Company
 category: exhibitions
 summary: MEPC · Aerospace & defense booth
 order: 5
-featured: 4
 cover: ./images/01-perspective.jpg
 coverCaption: Perspective
 intro: A large exhibition booth for the Middle East Propulsion Company, a Saudi specialist in aircraft engine maintenance, under the message “Partners in protecting the nation.”

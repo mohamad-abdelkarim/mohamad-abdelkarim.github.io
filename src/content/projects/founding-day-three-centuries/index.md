@@ -3,6 +3,7 @@ title: Saudi Founding Day — Three Centuries
 category: exhibitions
 summary: Outdoor Founding Day exhibition
 order: 10.5
+featured: 4
 cover: ./images/01-image.jpg
 intro: An outdoor exhibition celebrating Saudi Founding Day under the title “Three Centuries”, told through a sequence of Najdi-inspired pavilions, walls and gathering spaces.
 meta:

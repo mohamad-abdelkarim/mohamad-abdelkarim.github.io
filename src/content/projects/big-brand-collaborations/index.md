@@ -2,7 +2,7 @@
 title: Big Brand Collaborations
 category: exhibitions
 summary: EWC · Red Bull · Keiser
-order: 16
+order: 0.2
 cover: ./images/01-keiser-exhibition-booth.jpg
 coverCaption: Keiser — exhibition booth
 intro: Built pieces for major brands and events, including the Esports World Cup (EWC), Red Bull and Keiser.

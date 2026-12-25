@@ -3,8 +3,8 @@ title: Saudi National Day 95
 category: exhibitions
 summary: Themed event space
 order: 11
-cover: ./images/01-main-backdrop.jpg
-coverCaption: Main backdrop
+cover: ./images/02-landmarks-skyline.jpg
+coverCaption: Landmarks skyline
 intro: A themed space for Saudi National Day 95, built around the official theme “Our pride is in our nature” and a warm palette of terracotta walls, palms, woven baskets and traditional Sadu rugs.
 meta:
 - label: Event
@@ -23,8 +23,8 @@ blocks:
 - type: images
   layout: full
   images:
-  - src: ./images/02-landmarks-skyline.jpg
-    caption: Landmarks skyline
+  - src: ./images/01-main-backdrop.jpg
+    caption: Main backdrop
 - type: images
   layout: '3'
   images:

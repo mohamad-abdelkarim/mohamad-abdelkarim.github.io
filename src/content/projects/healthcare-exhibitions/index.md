@@ -1,14 +1,15 @@
 ---
 title: Healthcare Exhibitions
 category: exhibitions
-summary: AMAD · Johns Hopkins Aramco Healthcare · Getinge
+summary: AMAD · Getinge
 order: 6
+featured: 5
 cover: ./images/01-built-on-site.jpg
 coverCaption: Built on site
 intro: Exhibition booths for healthcare providers, each built around how patients and visitors move, meet and learn.
 meta:
 - label: Clients
-  value: AMAD · Johns Hopkins Aramco Healthcare · Getinge
+  value: AMAD · Getinge
 - label: Type
   value: Exhibition booths
 blocks:
@@ -52,44 +53,6 @@ blocks:
   layout: full
   images:
   - src: ./images/11-plan.jpg
-    caption: Plan
-- type: text
-  heading: Johns Hopkins Aramco Healthcare
-  body: An open booth in deep blue and bright cyan, crowned by a suspended circular screen. Rounded information totems, a reception counter and a central column lead to a glazed meeting room and a lounge.
-  list:
-    title: Key elements
-    items:
-    - Suspended circular screen
-    - Rounded information totems
-    - Glazed meeting room
-- type: images
-  layout: full
-  images:
-  - src: ./images/12-image.jpg
-- type: images
-  layout: '3'
-  images:
-  - src: ./images/13-image.jpg
-  - src: ./images/14-image.jpg
-  - src: ./images/15-image.jpg
-- type: images
-  layout: '3'
-  images:
-  - src: ./images/16-image.jpg
-  - src: ./images/17-information-totems.jpg
-    caption: Information totems
-  - src: ./images/18-image.jpg
-- type: images
-  layout: '2'
-  images:
-  - src: ./images/19-meeting-room.jpg
-    caption: Meeting room
-  - src: ./images/20-aerial-view.jpg
-    caption: Aerial view
-- type: images
-  layout: full
-  images:
-  - src: ./images/21-plan.jpg
     caption: Plan
 - type: text
   heading: Getinge
